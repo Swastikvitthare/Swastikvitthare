@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Swastik Vitthare</title>
+  <desc id="desc">Building software, AI, security tools, and electronics projects</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="0.55" stop-color="#102843"/>
+      <stop offset="1" stop-color="#0b1220"/>
+    </linearGradient>
+    <linearGradient id="glow" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+  <g fill="none" stroke="#38bdf8" stroke-opacity=".18" stroke-width="2">
+    <path d="M0 75h130l35 35h110M0 230h180l40-40h120"/>
+    <path d="M1200 64h-180l-42 42h-125M1200 245h-125l-50-50h-145"/>
+    <circle cx="930" cy="150" r="106"/><circle cx="930" cy="150" r="72"/>
+    <path d="M824 150h212M930 44v212"/>
+  </g>
+  <g fill="#34d399"><circle cx="165" cy="110" r="5"/><circle cx="220" cy="190" r="5"/><circle cx="978" cy="106" r="7"/><circle cx="880" cy="195" r="5"/></g>
+  <text x="72" y="119" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="51" font-weight="700" letter-spacing="2">SWASTIK VITTHARE</text>
+  <rect x="72" y="142" width="370" height="5" rx="2" fill="url(#glow)"/>
+  <text x="72" y="190" fill="#b8d4e7" font-family="Segoe UI, Arial, sans-serif" font-size="21">Software · AI · Security · Electronics</text>
+  <text x="72" y="238" fill="#70e1c0" font-family="Segoe UI, Arial, sans-serif" font-size="16" letter-spacing="3">BUILD  /  EXPLORE  /  IMPROVE</text>
+</svg>
