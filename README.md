@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center"><a href="https://github.com/Swastikvitthare">Swastik Vitthare</a></h1>
-<p align="center"><strong>Software Development &nbsp;·&nbsp; Applied AI &nbsp;·&nbsp; Cybersecurity</strong></p>
+<p align="center"><strong>Learner &amp; developer</strong></p>
 <p align="center">
   <a href="#featured-work">Featured work</a> &nbsp; / &nbsp;
   <a href="#engineering-directory">Engineering directory</a> &nbsp; / &nbsp;
@@ -13,7 +13,7 @@
 
 ## About
 
-I build software at the intersection of applied AI, cybersecurity and systems engineering. My portfolio spans application security, commerce platforms, web experiences, local AI and embedded hardware. I care about useful interfaces, reliable implementations, privacy and responsible research.
+I learn by building. With OCASIA I’m learning how an order and its inventory stay in sync. With MotionLink I’m exploring how a tilt of the hand can become input on a PC. My GitHub also follows my work on local AI, web apps, automation, and security tools like PatchPilot.
 
 <table>
 <tr>
