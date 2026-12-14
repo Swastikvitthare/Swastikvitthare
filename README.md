@@ -2,7 +2,7 @@
   <img src="assets/banner.svg" width="100%" alt="Swastik Vitthare — software development, artificial intelligence, cybersecurity and embedded systems" />
 </p>
 
-<h1 align="center">Swastik Vitthare</h1>
+<h1 align="center"><a href="https://github.com/Swastikvitthare">Swastik Vitthare</a></h1>
 <p align="center"><strong>Software Development &nbsp;·&nbsp; Applied AI &nbsp;·&nbsp; Cybersecurity</strong></p>
 <p align="center">
   <a href="#featured-work">Featured work</a> &nbsp; / &nbsp;
