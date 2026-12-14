@@ -1,141 +1,160 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Swastik Vitthare — The Ronin Engineer" width="100%" />
+  <img src="assets/banner.svg" width="100%" alt="Swastik Vitthare — The Ronin Engineer" />
 </p>
 
 <h1 align="center">SWASTIK VITTHARE</h1>
-<p align="center"><strong>Software Engineering &nbsp; / &nbsp; Applied AI &nbsp; / &nbsp; Cybersecurity</strong></p>
-<p align="center">Independent developer · Systems builder · OSINT enthusiast</p>
+<p align="center"><strong>SOFTWARE ENGINEERING · APPLIED AI · DEFENSIVE CYBERSECURITY</strong></p>
+<p align="center">Independent developer / Product engineering / OSINT research / Embedded systems</p>
 <p align="center">
-  <img src="https://img.shields.io/badge/FOCUS-DEFENSIVE_SECURITY-161616?style=flat-square&labelColor=9b1c24" alt="Defensive security" />
-  <img src="https://img.shields.io/badge/RESEARCH-OSINT-161616?style=flat-square&labelColor=9b1c24" alt="OSINT research" />
-  <img src="https://img.shields.io/badge/ENGINEERING-APPLIED_AI-161616?style=flat-square&labelColor=9b1c24" alt="Applied AI" />
+  <a href="#01--product-portfolio">PRODUCTS</a> &nbsp;·&nbsp;
+  <a href="#02--engineering-divisions">DIVISIONS</a> &nbsp;·&nbsp;
+  <a href="#03--security--intelligence">SECURITY</a> &nbsp;·&nbsp;
+  <a href="#04--technical-toolkit">STACK</a> &nbsp;·&nbsp;
+  <a href="portfolio/README.md">FULL ARCHIVE</a>
 </p>
 
 ---
 
-## 01 / Engineering profile
+I build software and intelligent systems across application security, commerce, local AI, digital media and hardware interfaces. I approach engineering as an investigation: understand the system, identify its constraints, build a solution and test what actually works.
 
-I build software at the intersection of intelligent systems, security and product engineering. My interests range from AI-assisted vulnerability analysis and local inference to multi-tenant SaaS, digital media and hardware interfaces.
+> **Research the problem. Engineer the solution. Verify the result.**
 
-I approach systems with an investigative mindset: understand the architecture, question assumptions, identify failure modes, and build practical solutions. My security interests focus on defensive research, open-source intelligence, evidence verification and responsible vulnerability analysis.
+<table>
+<tr><td align="center" width="33%"><strong>59</strong><br/><sub>Named workstreams</sub></td><td align="center" width="33%"><strong>06</strong><br/><sub>Engineering divisions</sub></td><td align="center" width="33%"><strong>03</strong><br/><sub>Private product repositories</sub></td></tr>
+</table>
 
-> **Build with intent. Question assumptions. Verify the result.**
+<sub>The archive includes products, components, prototypes, tools and research. It is not a count of standalone released applications.</sub>
 
-## 02 / Product portfolio
+## 01 / Product portfolio
 
-Selected products with documented implementations or tested build artifacts. Private projects are described at a product level; their source code remains private.
+Selected work with documented repositories, delivered artifacts or recorded prototype development. Each brief describes the product, architecture, capabilities and verification limits.
 
-| Product | Product category | Availability / maturity |
-| :--- | :--- | :--- |
-| [**PATCHPILOT**](https://github.com/Swastikvitthare/PatchPilot) | AI-assisted application security | Public repository |
-| **OCASIA** | Multi-tenant commerce operations | Private · active development |
-| **THE BERLIN HOUSE** | Hospitality web experience | Private · implemented website |
-| **THE PRIVATE LIBRARY** | Digital knowledge and reading platform | Private · implemented application |
-| **OFFLINEMIX** | Android offline media management | APK build · signature verified |
-| **VISIONCORE** | Local multimodal inference for browsers | Working prototype · browser tests |
+<table>
+<tr>
+<td width="50%" valign="top"><h3><a href="portfolio/projects/patchpilot.md">PATCHPILOT</a></h3><strong>Application Security Intelligence</strong><p>A defensive application-security tool for Python developers that connects static findings to explanations, proposed fixes, comparison and reporting.</p><p><code>Public repository</code></p><sub>Python · FastAPI · Next.js · Gemma 4</sub><p><a href="portfolio/projects/patchpilot.md">Product brief →</a> &nbsp;·&nbsp; <a href="https://github.com/Swastikvitthare/PatchPilot">Source</a></p></td>
+<td width="50%" valign="top"><h3><a href="portfolio/projects/ocasia.md">OCASIA</a></h3><strong>Commerce Operations Platform</strong><p>A multi-tenant business workspace for product sellers, bringing inventory, orders, catalogue management and storefront publishing together.</p><p><code>Private repository · Development</code></p><sub>Next.js · TypeScript · Supabase · PostgreSQL · Gemini</sub><p><a href="portfolio/projects/ocasia.md">Product brief →</a></p></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><h3><a href="portfolio/projects/berlin-house.md">THE BERLIN HOUSE</a></h3><strong>Hospitality Experience Platform</strong><p>A responsive accommodation website focused on property discovery, campus directions and enquiries.</p><p><code>Private repository · Implemented website</code></p><sub>HTML · CSS · JavaScript</sub><p><a href="portfolio/projects/berlin-house.md">Product brief →</a></p></td>
+<td width="50%" valign="top"><h3><a href="portfolio/projects/private-library.md">THE PRIVATE LIBRARY</a></h3><strong>Digital Knowledge Platform</strong><p>A personal digital library with a searchable catalogue, an integrated reading environment and browser-local reading state.</p><p><code>Private repository · Implemented application</code></p><sub>JavaScript · HTML · CSS · PDF.js</sub><p><a href="portfolio/projects/private-library.md">Product brief →</a></p></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><h3><a href="portfolio/projects/offlinemix.md">OFFLINEMIX</a></h3><strong>Android Media Library</strong><p>An offline media library for user-supplied supported audio files and music preference imports.</p><p><code>APK artifact · Build checks reported</code></p><sub>Android · Local media</sub><p><a href="portfolio/projects/offlinemix.md">Product brief →</a></p></td>
+<td width="50%" valign="top"><h3><a href="portfolio/projects/visioncore.md">VISIONCORE</a></h3><strong>Local Multimodal Browser Intelligence</strong><p>Portfolio name for the Local Vision Assistant, focused on local inference and browser content interpretation in permitted practice and testing contexts.</p><p><code>Tested local prototype · Development</code></p><sub>Chromium Extensions · JavaScript · Ollama</sub><p><a href="portfolio/projects/visioncore.md">Product brief →</a></p></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><h3><a href="portfolio/projects/beastmode.md">BEASTMODE STUDIO</a></h3><strong>Interactive Web Experience</strong><p>A single-file animated web experience designed to work offline and on mobile-friendly layouts.</p><p><code>HTML artifact · Delivered</code></p><sub>HTML · CSS · JavaScript</sub><p><a href="portfolio/projects/beastmode.md">Product brief →</a></p></td>
+<td width="50%" valign="top"><h3><a href="portfolio/projects/motionlink.md">MOTIONLINK</a></h3><strong>Embedded Motion Interface</strong><p>An embedded input experiment translating motion sensor readings into PC-oriented interaction.</p><p><code>Experimental prototype</code></p><sub>ESP8266 · MPU6050 · Serial</sub><p><a href="portfolio/projects/motionlink.md">Product brief →</a></p></td>
+</tr>
+</table>
 
-### PATCHPILOT — Application Security Intelligence
+## 02 / Engineering divisions
 
-AI-assisted Python code analysis that combines static security checks with readable explanations, proposed remediation and patch review. Built to make security findings actionable rather than simply reporting them.
+The full archive is organized by technical domain. Open any division to see individual workstreams, parent products and maturity labels.
 
-**Capabilities:** vulnerability scanning · credential detection · AI explanations · patch comparison · re-scanning · security reporting.
+<table>
+<tr>
+<td width="50%"><a href="portfolio/divisions/sentinel.md"><img src="assets/sentinel.svg" width="100%" alt="SENTINEL — Security engineering &amp; intelligence" /></a></td>
+<td width="50%"><a href="portfolio/divisions/cortex.md"><img src="assets/cortex.svg" width="100%" alt="CORTEX — Applied AI &amp; browser intelligence" /></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="portfolio/divisions/ocasia.md"><img src="assets/ocasia.svg" width="100%" alt="OCASIA — Commerce &amp; business systems" /></a></td>
+<td width="50%"><a href="portfolio/divisions/atlas.md"><img src="assets/atlas.svg" width="100%" alt="ATLAS — Digital experiences &amp; knowledge systems" /></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="portfolio/divisions/signal.md"><img src="assets/signal.svg" width="100%" alt="SIGNAL — Media &amp; embedded systems" /></a></td>
+<td width="50%"><a href="portfolio/divisions/nexus.md"><img src="assets/nexus.svg" width="100%" alt="NEXUS — Systems engineering &amp; automation" /></a></td>
+</tr>
+</table>
 
-**Stack:** Python, FastAPI, Next.js, Google Gemma.
+<details>
+<summary><strong>Expand complete workstream index / 59 entries</strong></summary>
 
-[Source code](https://github.com/Swastikvitthare/PatchPilot) · [Interactive demo](https://swastikvitthare.github.io/PatchPilot/)
+**[SENTINEL](portfolio/divisions/sentinel.md)** — Security engineering & intelligence
 
-### OCASIA — Commerce Operations Platform
+PatchPilot · Sentinel Scan · SecretWatch · Remedy AI · PatchVerify · AuditForge · IntelLens
 
-A multi-tenant business workspace designed for product sellers, bringing catalogue management, inventory, order operations and storefront publishing into one application.
+**[CORTEX](portfolio/divisions/cortex.md)** — Applied AI & browser intelligence
 
-**Capabilities:** business workspaces · team permissions · product variants · stock reservations · storefront drafts · AI-assisted product content · service enquiries.
+VisionCore · PageLens · Sightline · Consensus AI · SchemaGuard · Resilience Engine · ModelFoundry · DualCore AI · Assistive Interface Lab
 
-**Stack:** Next.js, TypeScript, Supabase, PostgreSQL, Gemini.
+**[OCASIA](portfolio/divisions/ocasia.md)** — Commerce & business systems
 
-**Status:** Private, under active development. Live marketplace, shipping and payment integrations are not claimed as production-ready.
+OCASIA · TenantCore · AccessMatrix · CatalogFlow · StockGuard · OrderFlow · CustomerDesk · Storefront Studio · Commerce Studio AI · ChannelBridge · ParcelDesk · BillingCore · EnquiryDesk · OpsConsole
 
-### THE BERLIN HOUSE — Hospitality Experience Platform
+**[ATLAS](portfolio/divisions/atlas.md)** — Digital experiences & knowledge systems
 
-A responsive website for a student accommodation business, designed around room discovery, campus navigation and enquiry conversion.
+The Berlin House · CampusAtlas · StayShowcase · ContactFlow · The Private Library · ShelfIndex · FolioReader · FocusSpace · ReadTrack · Ronin Identity · BeastMode Studio
 
-**Capabilities:** accommodation showcase · responsive navigation · campus map · contact and enquiry flows.
+**[SIGNAL](portfolio/divisions/signal.md)** — Media & embedded systems
 
-**Stack:** HTML, CSS, JavaScript.
+OfflineMix · MediaIndex · PreferenceBridge · MotionLink · TiltDrive · SerialBridge · MotionScope · SensorLedger · GestureHub · ModeWheel · MicroDisplay · GestureNav
 
-**Status:** Private implementation. No live booking or payment engine is claimed.
+**[NEXUS](portfolio/divisions/nexus.md)** — Systems engineering & automation
 
-### THE PRIVATE LIBRARY — Personal Knowledge Platform
+SystemTune · DeltaSync · InputMatrix · BootLab · NetworkRelay · AgentWorkbench
 
-An interactive digital library that combines a curated catalogue with an integrated reading environment.
+</details>
 
-**Capabilities:** searchable collection · PDF reader · page-spread mode · bookmarks · notes · reading progress · focus mode.
+[Full engineering directory →](portfolio/README.md) &nbsp;·&nbsp; [Evidence and release boundaries →](portfolio/evidence.md)
 
-**Stack:** JavaScript, HTML, CSS, PDF.js, browser storage.
+## 03 / Security & intelligence
 
-**Status:** Private application. Personal documents and library contents are not publicly distributed.
-
-### OFFLINEMIX — Android Media Library
-
-A native Android media library designed around locally available audio and offline listening. Imports supported audio files and music preferences exported by the user.
-
-**Capabilities:** offline audio playback · local media library · supported audio format discovery · preference import.
-
-**Status:** APK delivered; package signature and sample import checked. Full device compatibility has not been established.
-
-### VISIONCORE — Local Multimodal Browser Intelligence
-
-Portfolio name for my Local Vision Assistant project, a Chromium extension that experiments with on-device language and vision models for interpreting webpage content.
-
-**Capabilities:** local inference · page and screenshot interpretation · structured model responses · resilient browser workflows.
-
-**Stack:** JavaScript, Chromium Extensions, Ollama, local vision-language models.
-
-**Status:** Working local prototype with automated browser tests. Cloud-provider integration remains experimental.
-
----
-
-## 03 / Security & intelligence interests
-
-| Domain | Focus |
-| :--- | :--- |
-| Application security | Static analysis, common code vulnerabilities, remediation workflows |
-| OSINT | Public-source research, source evaluation, information verification |
-| AI security | Model reliability, output validation and safe integration patterns |
-| Systems security | Linux, software configuration and defensive engineering |
-| Research ethics | Authorized testing, privacy, responsible disclosure and evidence-based conclusions |
-
-## 04 / Engineering stack
-
-<p>
-  <img alt="Python" src="https://img.shields.io/badge/Python-161616?style=for-the-badge&logo=python&logoColor=white" />
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-161616?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-161616?style=for-the-badge&logo=javascript&logoColor=white" />
-  <img alt="HTML" src="https://img.shields.io/badge/HTML5-161616?style=for-the-badge&logo=html5&logoColor=white" />
-  <img alt="CSS" src="https://img.shields.io/badge/CSS-161616?style=for-the-badge&logo=css&logoColor=white" />
-  <img alt="React" src="https://img.shields.io/badge/React-161616?style=for-the-badge&logo=react&logoColor=white" />
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-161616?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-161616?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-161616?style=for-the-badge&logo=supabase&logoColor=white" />
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-161616?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img alt="Ollama" src="https://img.shields.io/badge/Ollama-161616?style=for-the-badge&logo=ollama&logoColor=white" />
-  <img alt="Arduino" src="https://img.shields.io/badge/Arduino-161616?style=for-the-badge&logo=arduino&logoColor=white" />
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-161616?style=for-the-badge&logo=linux&logoColor=white" />
-  <img alt="Git" src="https://img.shields.io/badge/Git-161616?style=for-the-badge&logo=git&logoColor=white" />
-</p>
-
-Additional areas of exploration: embedded systems, ESP8266, motion sensors, accessibility, robotics and human–computer interaction.
-
-## 05 / Operating principles
+| Discipline | Research focus |
+| :-- | :-- |
+| **Application security** | Static analysis, security findings, remediation, re-scanning and reporting |
+| **Open-source intelligence (OSINT)** | Public-source research, provenance, credibility and evidence assessment |
+| **AI reliability** | Model output validation, resilience and provider integration |
+| **Defensive systems research** | Trust boundaries, configuration and authorized testing |
+| **Research principles** | Privacy, reproducible evidence and responsible disclosure |
 
 ```text
-RESEARCH   →  Understand the problem and evaluate the evidence.
-ENGINEER   →  Build systems around real requirements.
-SECURE     →  Consider trust boundaries and failure modes.
-VALIDATE   →  Test the behavior, not just the presentation.
-ITERATE    →  Improve through feedback and experimentation.
+RESEARCH     / Understand the system and evaluate the evidence.
+ENGINEERING  / Design around actual requirements and constraints.
+SECURITY     / Identify trust boundaries and failure modes.
+VALIDATION   / Test behavior before claiming reliability.
+ITERATION    / Improve the system through feedback.
 ```
+
+## 04 / Technical toolkit
+
+**Languages**
+
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-17191c?style=flat-square&logo=python&logoColor=white" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-17191c?style=flat-square&logo=typescript&logoColor=white" />
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-17191c?style=flat-square&logo=javascript&logoColor=white" />
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-17191c?style=flat-square&logo=html5&logoColor=white" />
+  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-17191c?style=flat-square&logo=css&logoColor=white" />
+</p>
+
+**Application engineering**
+
+<p>
+  <img alt="React" src="https://img.shields.io/badge/React-17191c?style=flat-square&logo=react&logoColor=white" />
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-17191c?style=flat-square&logo=nextdotjs&logoColor=white" />
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-17191c?style=flat-square&logo=fastapi&logoColor=white" />
+  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-17191c?style=flat-square&logo=supabase&logoColor=white" />
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-17191c?style=flat-square&logo=postgresql&logoColor=white" />
+</p>
+
+**AI, embedded & systems**
+
+<p>
+  <img alt="Ollama" src="https://img.shields.io/badge/Ollama-17191c?style=flat-square&logo=ollama&logoColor=white" />
+  <img alt="Arduino" src="https://img.shields.io/badge/Arduino-17191c?style=flat-square&logo=arduino&logoColor=white" />
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-17191c?style=flat-square&logo=linux&logoColor=white" />
+  <img alt="Git" src="https://img.shields.io/badge/Git-17191c?style=flat-square&logo=git&logoColor=white" />
+</p>
+
+Additional exploration: ESP8266, motion sensors, Android media, local language models, browser extensions and accessibility.
+
+## 05 / Public work & private development
+
+[PatchPilot source](https://github.com/Swastikvitthare/PatchPilot) · [PatchPilot demo](https://swastikvitthare.github.io/PatchPilot/) · [Public repositories](https://github.com/Swastikvitthare?tab=repositories)
+
+OCASIA, The Berlin House and The Private Library are private repositories. Product-level descriptions are provided here without exposing source code, confidential configuration or personal documents.
 
 ---
 
-<p align="center"><strong>THE RONIN ENGINEER</strong><br/>Independent thinking. Deliberate engineering.</p>
-<p align="center"><a href="https://github.com/Swastikvitthare?tab=repositories">Explore public repositories →</a></p>
+<p align="center"><strong>THE RONIN ENGINEER</strong><br/><sub>Independent thinking. Deliberate engineering.</sub></p>

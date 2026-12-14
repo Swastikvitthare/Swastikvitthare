@@ -1,0 +1,479 @@
+{
+  "schema_version": 1,
+  "count": 59,
+  "description": "Portfolio labels for mixed-maturity products, components and research; not standalone release count.",
+  "workstreams": [
+    {
+      "id": 1,
+      "name": "PatchPilot",
+      "scope": "Application security analysis platform",
+      "status": "Repository",
+      "division": "sentinel",
+      "parent": null
+    },
+    {
+      "id": 2,
+      "name": "Sentinel Scan",
+      "scope": "Python static analysis and vulnerability findings",
+      "status": "Module",
+      "division": "sentinel",
+      "parent": "PatchPilot"
+    },
+    {
+      "id": 3,
+      "name": "SecretWatch",
+      "scope": "Hardcoded credential and secret detection",
+      "status": "Module",
+      "division": "sentinel",
+      "parent": "PatchPilot"
+    },
+    {
+      "id": 4,
+      "name": "Remedy AI",
+      "scope": "AI-assisted explanation and remediation suggestions",
+      "status": "Module",
+      "division": "sentinel",
+      "parent": "PatchPilot"
+    },
+    {
+      "id": 5,
+      "name": "PatchVerify",
+      "scope": "Code comparison and security re-scanning",
+      "status": "Module",
+      "division": "sentinel",
+      "parent": "PatchPilot"
+    },
+    {
+      "id": 6,
+      "name": "AuditForge",
+      "scope": "Downloadable security analysis reports",
+      "status": "Module",
+      "division": "sentinel",
+      "parent": "PatchPilot"
+    },
+    {
+      "id": 7,
+      "name": "IntelLens",
+      "scope": "Public-source research and information verification interest",
+      "status": "Research",
+      "division": "sentinel",
+      "parent": null
+    },
+    {
+      "id": 8,
+      "name": "VisionCore",
+      "scope": "Local multimodal Chromium browser assistant prototype",
+      "status": "Prototype",
+      "division": "cortex",
+      "parent": null
+    },
+    {
+      "id": 9,
+      "name": "PageLens",
+      "scope": "Webpage content and DOM interpretation",
+      "status": "Module",
+      "division": "cortex",
+      "parent": "VisionCore"
+    },
+    {
+      "id": 10,
+      "name": "Sightline",
+      "scope": "Screenshot and visual-content interpretation",
+      "status": "Module",
+      "division": "cortex",
+      "parent": "VisionCore"
+    },
+    {
+      "id": 11,
+      "name": "Consensus AI",
+      "scope": "Multi-pass model response comparison",
+      "status": "Module",
+      "division": "cortex",
+      "parent": "VisionCore"
+    },
+    {
+      "id": 12,
+      "name": "SchemaGuard",
+      "scope": "Structured model-output validation",
+      "status": "Module",
+      "division": "cortex",
+      "parent": "VisionCore"
+    },
+    {
+      "id": 13,
+      "name": "Resilience Engine",
+      "scope": "Recovery from inference and navigation failures",
+      "status": "Module",
+      "division": "cortex",
+      "parent": "VisionCore"
+    },
+    {
+      "id": 14,
+      "name": "ModelFoundry",
+      "scope": "Local Qwen, Gemma and Ollama experimentation",
+      "status": "Lab",
+      "division": "cortex",
+      "parent": null
+    },
+    {
+      "id": 15,
+      "name": "DualCore AI",
+      "scope": "Local/cloud inference provider integration",
+      "status": "Development",
+      "division": "cortex",
+      "parent": "VisionCore"
+    },
+    {
+      "id": 16,
+      "name": "Assistive Interface Lab",
+      "scope": "Accessibility-oriented software exploration",
+      "status": "Research",
+      "division": "cortex",
+      "parent": null
+    },
+    {
+      "id": 17,
+      "name": "OCASIA",
+      "scope": "Multi-tenant business operations platform",
+      "status": "Development",
+      "division": "ocasia",
+      "parent": null
+    },
+    {
+      "id": 18,
+      "name": "TenantCore",
+      "scope": "Business workspaces and account isolation",
+      "status": "Module",
+      "division": "ocasia",
+      "parent": "OCASIA"
+    },
+    {
+      "id": 19,
+      "name": "AccessMatrix",
+      "scope": "Team invitations, roles and permissions",
+      "status": "Module",
+      "division": "ocasia",
+      "parent": "OCASIA"
+    },
+    {
+      "id": 20,
+      "name": "CatalogFlow",
+      "scope": "Product catalogue, variants and SKU management",
+      "status": "Module",
+      "division": "ocasia",
+      "parent": "OCASIA"
+    },
+    {
+      "id": 21,
+      "name": "StockGuard",
+      "scope": "Inventory counts, reservations and release workflows",
+      "status": "Module",
+      "division": "ocasia",
+      "parent": "OCASIA"
+    },
+    {
+      "id": 22,
+      "name": "OrderFlow",
+      "scope": "Order records, lifecycle and operations",
+      "status": "Module",
+      "division": "ocasia",
+      "parent": "OCASIA"
+    },
+    {
+      "id": 23,
+      "name": "CustomerDesk",
+      "scope": "Customer records and business workspace tools",
+      "status": "Module",
+      "division": "ocasia",
+      "parent": "OCASIA"
+    },
+    {
+      "id": 24,
+      "name": "Storefront Studio",
+      "scope": "Storefront drafts, previews and publishing",
+      "status": "Module",
+      "division": "ocasia",
+      "parent": "OCASIA"
+    },
+    {
+      "id": 25,
+      "name": "Commerce Studio AI",
+      "scope": "AI-assisted product content with human review",
+      "status": "Module",
+      "division": "ocasia",
+      "parent": "OCASIA"
+    },
+    {
+      "id": 26,
+      "name": "ChannelBridge",
+      "scope": "Marketplace mapping and adapter architecture",
+      "status": "Development",
+      "division": "ocasia",
+      "parent": "OCASIA"
+    },
+    {
+      "id": 27,
+      "name": "ParcelDesk",
+      "scope": "Shipment draft preparation",
+      "status": "Module",
+      "division": "ocasia",
+      "parent": "OCASIA"
+    },
+    {
+      "id": 28,
+      "name": "BillingCore",
+      "scope": "Test-mode subscription and webhook workflows",
+      "status": "Development",
+      "division": "ocasia",
+      "parent": "OCASIA"
+    },
+    {
+      "id": 29,
+      "name": "EnquiryDesk",
+      "scope": "Service enquiries and notification workflows",
+      "status": "Development",
+      "division": "ocasia",
+      "parent": "OCASIA"
+    },
+    {
+      "id": 30,
+      "name": "OpsConsole",
+      "scope": "Platform administration and operational metrics",
+      "status": "Module",
+      "division": "ocasia",
+      "parent": "OCASIA"
+    },
+    {
+      "id": 31,
+      "name": "The Berlin House",
+      "scope": "Responsive hospitality website",
+      "status": "Repository",
+      "division": "atlas",
+      "parent": null
+    },
+    {
+      "id": 32,
+      "name": "CampusAtlas",
+      "scope": "Campus map and travel-direction experience",
+      "status": "Module",
+      "division": "atlas",
+      "parent": "The Berlin House"
+    },
+    {
+      "id": 33,
+      "name": "StayShowcase",
+      "scope": "Accommodation discovery and room presentation",
+      "status": "Module",
+      "division": "atlas",
+      "parent": "The Berlin House"
+    },
+    {
+      "id": 34,
+      "name": "ContactFlow",
+      "scope": "Validated email and messaging enquiry experience",
+      "status": "Module",
+      "division": "atlas",
+      "parent": "The Berlin House"
+    },
+    {
+      "id": 35,
+      "name": "The Private Library",
+      "scope": "Interactive digital knowledge platform",
+      "status": "Repository",
+      "division": "atlas",
+      "parent": null
+    },
+    {
+      "id": 36,
+      "name": "ShelfIndex",
+      "scope": "Searchable catalogue, filters and collection views",
+      "status": "Module",
+      "division": "atlas",
+      "parent": "The Private Library"
+    },
+    {
+      "id": 37,
+      "name": "FolioReader",
+      "scope": "PDF reading and page-spread interface",
+      "status": "Module",
+      "division": "atlas",
+      "parent": "The Private Library"
+    },
+    {
+      "id": 38,
+      "name": "FocusSpace",
+      "scope": "Distraction-reduced reading mode",
+      "status": "Module",
+      "division": "atlas",
+      "parent": "The Private Library"
+    },
+    {
+      "id": 39,
+      "name": "ReadTrack",
+      "scope": "Reading progress, bookmarks and notes",
+      "status": "Module",
+      "division": "atlas",
+      "parent": "The Private Library"
+    },
+    {
+      "id": 40,
+      "name": "Ronin Identity",
+      "scope": "Developer profile and custom SVG visual identity",
+      "status": "Artifact",
+      "division": "atlas",
+      "parent": null
+    },
+    {
+      "id": 41,
+      "name": "OfflineMix",
+      "scope": "Android offline media library",
+      "status": "Artifact",
+      "division": "signal",
+      "parent": null
+    },
+    {
+      "id": 42,
+      "name": "MediaIndex",
+      "scope": "Local audio discovery and library organization",
+      "status": "Module",
+      "division": "signal",
+      "parent": "OfflineMix"
+    },
+    {
+      "id": 43,
+      "name": "PreferenceBridge",
+      "scope": "Music preference import experiments",
+      "status": "Lab",
+      "division": "signal",
+      "parent": "OfflineMix"
+    },
+    {
+      "id": 44,
+      "name": "MotionLink",
+      "scope": "ESP8266 and MPU6050 motion-control prototype",
+      "status": "Prototype",
+      "division": "signal",
+      "parent": null
+    },
+    {
+      "id": 45,
+      "name": "TiltDrive",
+      "scope": "Motion-based racing control using sensor input",
+      "status": "Prototype",
+      "division": "signal",
+      "parent": "MotionLink"
+    },
+    {
+      "id": 46,
+      "name": "SerialBridge",
+      "scope": "Microcontroller-to-PC serial input bridge",
+      "status": "Prototype",
+      "division": "signal",
+      "parent": "MotionLink"
+    },
+    {
+      "id": 47,
+      "name": "MotionScope",
+      "scope": "Live browser-based 3D orientation visualization",
+      "status": "Prototype",
+      "division": "signal",
+      "parent": "MotionLink"
+    },
+    {
+      "id": 48,
+      "name": "SensorLedger",
+      "scope": "Motion telemetry CSV logging design",
+      "status": "Concept",
+      "division": "signal",
+      "parent": "MotionLink"
+    },
+    {
+      "id": 49,
+      "name": "GestureHub",
+      "scope": "Universal gesture-driven device routing design",
+      "status": "Concept",
+      "division": "signal",
+      "parent": null
+    },
+    {
+      "id": 50,
+      "name": "ModeWheel",
+      "scope": "Gesture-driven virtual device selector design",
+      "status": "Concept",
+      "division": "signal",
+      "parent": "GestureHub"
+    },
+    {
+      "id": 51,
+      "name": "MicroDisplay",
+      "scope": "ESP8266 OLED display experimentation",
+      "status": "Lab",
+      "division": "signal",
+      "parent": null
+    },
+    {
+      "id": 52,
+      "name": "GestureNav",
+      "scope": "Gesture-oriented mobile navigation exploration",
+      "status": "Concept",
+      "division": "signal",
+      "parent": null
+    },
+    {
+      "id": 53,
+      "name": "SystemTune",
+      "scope": "Windows resource reporting and user-approved optimization utility",
+      "status": "Artifact",
+      "division": "nexus",
+      "parent": null
+    },
+    {
+      "id": 54,
+      "name": "DeltaSync",
+      "scope": "Folder comparison and selective file-copy utility",
+      "status": "Development",
+      "division": "nexus",
+      "parent": null
+    },
+    {
+      "id": 55,
+      "name": "InputMatrix",
+      "scope": "Controller input mapping and deadzone experiments",
+      "status": "Lab",
+      "division": "nexus",
+      "parent": null
+    },
+    {
+      "id": 56,
+      "name": "BootLab",
+      "scope": "Windows/Linux dual-boot and recovery experiments",
+      "status": "Lab",
+      "division": "nexus",
+      "parent": null
+    },
+    {
+      "id": 57,
+      "name": "NetworkRelay",
+      "scope": "Repeater and wireless connectivity configuration experiments",
+      "status": "Lab",
+      "division": "nexus",
+      "parent": null
+    },
+    {
+      "id": 58,
+      "name": "AgentWorkbench",
+      "scope": "Developer tooling, agent skills and MCP configuration",
+      "status": "Lab",
+      "division": "nexus",
+      "parent": null
+    },
+    {
+      "id": 59,
+      "name": "BeastMode Studio",
+      "scope": "Single-file animated offline-friendly website with browser-local persistence",
+      "status": "Artifact",
+      "division": "atlas",
+      "parent": null
+    }
+  ]
+}
