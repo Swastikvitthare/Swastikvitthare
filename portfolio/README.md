@@ -2,9 +2,9 @@
 
 [Return to profile](../README.md) · [Evidence and maturity](evidence.md)
 
-A navigable archive of 59 named products, modules, prototypes, utilities and research workstreams. The division names and many component labels are portfolio branding, not separate released products or companies.
+A navigable archive of 59 named products, modules, prototypes, utilities and research workstreams. Many component labels are portfolio branding, not separate released products or companies.
 
-## [SENTINEL — Security engineering & intelligence](divisions/sentinel.md)
+## [Cybersecurity & Intelligence](divisions/security.md)
 
 | ID | Workstream | Scope | Maturity |
 | :-- | :-- | :-- | :-- |
@@ -16,7 +16,7 @@ A navigable archive of 59 named products, modules, prototypes, utilities and res
 | 06 | **AuditForge** | Downloadable security analysis reports | Module |
 | 07 | **IntelLens** | Public-source research and information verification interest | Research |
 
-## [CORTEX — Applied AI & browser intelligence](divisions/cortex.md)
+## [Artificial Intelligence](divisions/ai.md)
 
 | ID | Workstream | Scope | Maturity |
 | :-- | :-- | :-- | :-- |
@@ -30,7 +30,7 @@ A navigable archive of 59 named products, modules, prototypes, utilities and res
 | 15 | **DualCore AI** | Local/cloud inference provider integration | Development |
 | 16 | **Assistive Interface Lab** | Accessibility-oriented software exploration | Research |
 
-## [OCASIA — Commerce & business systems](divisions/ocasia.md)
+## [Business & Commerce](divisions/commerce.md)
 
 | ID | Workstream | Scope | Maturity |
 | :-- | :-- | :-- | :-- |
@@ -49,7 +49,7 @@ A navigable archive of 59 named products, modules, prototypes, utilities and res
 | 29 | **EnquiryDesk** | Service enquiries and notification workflows | Development |
 | 30 | **OpsConsole** | Platform administration and operational metrics | Module |
 
-## [ATLAS — Digital experiences & knowledge systems](divisions/atlas.md)
+## [Web & Digital Products](divisions/web.md)
 
 | ID | Workstream | Scope | Maturity |
 | :-- | :-- | :-- | :-- |
@@ -62,10 +62,10 @@ A navigable archive of 59 named products, modules, prototypes, utilities and res
 | 37 | **FolioReader** | PDF reading and page-spread interface | Module |
 | 38 | **FocusSpace** | Distraction-reduced reading mode | Module |
 | 39 | **ReadTrack** | Reading progress, bookmarks and notes | Module |
-| 40 | **Ronin Identity** | Developer profile and custom SVG visual identity | Artifact |
+| 40 | **Profile Design System** | Developer profile and custom SVG visual identity | Artifact |
 | 59 | [**BeastMode Studio**](projects/beastmode.md) | Single-file animated offline-friendly website with browser-local persistence | Artifact |
 
-## [SIGNAL — Media & embedded systems](divisions/signal.md)
+## [Embedded Systems & Media](divisions/embedded.md)
 
 | ID | Workstream | Scope | Maturity |
 | :-- | :-- | :-- | :-- |
@@ -82,7 +82,7 @@ A navigable archive of 59 named products, modules, prototypes, utilities and res
 | 51 | **MicroDisplay** | ESP8266 OLED display experimentation | Lab |
 | 52 | **GestureNav** | Gesture-oriented mobile navigation exploration | Concept |
 
-## [NEXUS — Systems engineering & automation](divisions/nexus.md)
+## [Systems & Automation](divisions/systems.md)
 
 | ID | Workstream | Scope | Maturity |
 | :-- | :-- | :-- | :-- |

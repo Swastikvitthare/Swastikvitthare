@@ -1,160 +1,143 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Swastik Vitthare — The Ronin Engineer" />
+  <img src="assets/banner.svg" width="100%" alt="Swastik Vitthare — software development, artificial intelligence, cybersecurity and embedded systems" />
 </p>
 
-<h1 align="center">SWASTIK VITTHARE</h1>
-<p align="center"><strong>SOFTWARE ENGINEERING · APPLIED AI · DEFENSIVE CYBERSECURITY</strong></p>
-<p align="center">Independent developer / Product engineering / OSINT research / Embedded systems</p>
+<h1 align="center">Swastik Vitthare</h1>
+<p align="center"><strong>Software Development &nbsp;·&nbsp; Applied AI &nbsp;·&nbsp; Cybersecurity</strong></p>
 <p align="center">
-  <a href="#01--product-portfolio">PRODUCTS</a> &nbsp;·&nbsp;
-  <a href="#02--engineering-divisions">DIVISIONS</a> &nbsp;·&nbsp;
-  <a href="#03--security--intelligence">SECURITY</a> &nbsp;·&nbsp;
-  <a href="#04--technical-toolkit">STACK</a> &nbsp;·&nbsp;
-  <a href="portfolio/README.md">FULL ARCHIVE</a>
+  <a href="#featured-work">Featured work</a> &nbsp; / &nbsp;
+  <a href="#engineering-directory">Engineering directory</a> &nbsp; / &nbsp;
+  <a href="#technical-toolkit">Technical toolkit</a> &nbsp; / &nbsp;
+  <a href="portfolio/README.md">Full archive</a>
 </p>
 
----
+## About
 
-I build software and intelligent systems across application security, commerce, local AI, digital media and hardware interfaces. I approach engineering as an investigation: understand the system, identify its constraints, build a solution and test what actually works.
-
-> **Research the problem. Engineer the solution. Verify the result.**
-
-<table>
-<tr><td align="center" width="33%"><strong>59</strong><br/><sub>Named workstreams</sub></td><td align="center" width="33%"><strong>06</strong><br/><sub>Engineering divisions</sub></td><td align="center" width="33%"><strong>03</strong><br/><sub>Private product repositories</sub></td></tr>
-</table>
-
-<sub>The archive includes products, components, prototypes, tools and research. It is not a count of standalone released applications.</sub>
-
-## 01 / Product portfolio
-
-Selected work with documented repositories, delivered artifacts or recorded prototype development. Each brief describes the product, architecture, capabilities and verification limits.
+I build software at the intersection of applied AI, cybersecurity and systems engineering. My portfolio spans application security, commerce platforms, web experiences, local AI and embedded hardware. I care about useful interfaces, reliable implementations, privacy and responsible research.
 
 <table>
 <tr>
-<td width="50%" valign="top"><h3><a href="portfolio/projects/patchpilot.md">PATCHPILOT</a></h3><strong>Application Security Intelligence</strong><p>A defensive application-security tool for Python developers that connects static findings to explanations, proposed fixes, comparison and reporting.</p><p><code>Public repository</code></p><sub>Python · FastAPI · Next.js · Gemma 4</sub><p><a href="portfolio/projects/patchpilot.md">Product brief →</a> &nbsp;·&nbsp; <a href="https://github.com/Swastikvitthare/PatchPilot">Source</a></p></td>
-<td width="50%" valign="top"><h3><a href="portfolio/projects/ocasia.md">OCASIA</a></h3><strong>Commerce Operations Platform</strong><p>A multi-tenant business workspace for product sellers, bringing inventory, orders, catalogue management and storefront publishing together.</p><p><code>Private repository · Development</code></p><sub>Next.js · TypeScript · Supabase · PostgreSQL · Gemini</sub><p><a href="portfolio/projects/ocasia.md">Product brief →</a></p></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><h3><a href="portfolio/projects/berlin-house.md">THE BERLIN HOUSE</a></h3><strong>Hospitality Experience Platform</strong><p>A responsive accommodation website focused on property discovery, campus directions and enquiries.</p><p><code>Private repository · Implemented website</code></p><sub>HTML · CSS · JavaScript</sub><p><a href="portfolio/projects/berlin-house.md">Product brief →</a></p></td>
-<td width="50%" valign="top"><h3><a href="portfolio/projects/private-library.md">THE PRIVATE LIBRARY</a></h3><strong>Digital Knowledge Platform</strong><p>A personal digital library with a searchable catalogue, an integrated reading environment and browser-local reading state.</p><p><code>Private repository · Implemented application</code></p><sub>JavaScript · HTML · CSS · PDF.js</sub><p><a href="portfolio/projects/private-library.md">Product brief →</a></p></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><h3><a href="portfolio/projects/offlinemix.md">OFFLINEMIX</a></h3><strong>Android Media Library</strong><p>An offline media library for user-supplied supported audio files and music preference imports.</p><p><code>APK artifact · Build checks reported</code></p><sub>Android · Local media</sub><p><a href="portfolio/projects/offlinemix.md">Product brief →</a></p></td>
-<td width="50%" valign="top"><h3><a href="portfolio/projects/visioncore.md">VISIONCORE</a></h3><strong>Local Multimodal Browser Intelligence</strong><p>Portfolio name for the Local Vision Assistant, focused on local inference and browser content interpretation in permitted practice and testing contexts.</p><p><code>Tested local prototype · Development</code></p><sub>Chromium Extensions · JavaScript · Ollama</sub><p><a href="portfolio/projects/visioncore.md">Product brief →</a></p></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><h3><a href="portfolio/projects/beastmode.md">BEASTMODE STUDIO</a></h3><strong>Interactive Web Experience</strong><p>A single-file animated web experience designed to work offline and on mobile-friendly layouts.</p><p><code>HTML artifact · Delivered</code></p><sub>HTML · CSS · JavaScript</sub><p><a href="portfolio/projects/beastmode.md">Product brief →</a></p></td>
-<td width="50%" valign="top"><h3><a href="portfolio/projects/motionlink.md">MOTIONLINK</a></h3><strong>Embedded Motion Interface</strong><p>An embedded input experiment translating motion sensor readings into PC-oriented interaction.</p><p><code>Experimental prototype</code></p><sub>ESP8266 · MPU6050 · Serial</sub><p><a href="portfolio/projects/motionlink.md">Product brief →</a></p></td>
+<td align="center" width="33%"><h2>59</h2><strong>Named workstreams</strong><br/><sub>Products, modules and experiments</sub></td>
+<td align="center" width="33%"><h2>06</h2><strong>Engineering areas</strong><br/><sub>From AI to embedded systems</sub></td>
+<td align="center" width="33%"><h2>09</h2><strong>Project briefs</strong><br/><sub>Architecture and maturity</sub></td>
 </tr>
 </table>
 
-## 02 / Engineering divisions
+<sub>Workstreams are not a count of independently released or production-tested applications. See <a href="portfolio/evidence.md">evidence and maturity</a>.</sub>
 
-The full archive is organized by technical domain. Open any division to see individual workstreams, parent products and maturity labels.
+## Featured work
+
+A selection of repository-backed products and hands-on prototypes. Each brief explains the implementation, technology and current maturity.
 
 <table>
 <tr>
-<td width="50%"><a href="portfolio/divisions/sentinel.md"><img src="assets/sentinel.svg" width="100%" alt="SENTINEL — Security engineering &amp; intelligence" /></a></td>
-<td width="50%"><a href="portfolio/divisions/cortex.md"><img src="assets/cortex.svg" width="100%" alt="CORTEX — Applied AI &amp; browser intelligence" /></a></td>
+<td width="50%" valign="top">
+<a href="portfolio/projects/patchpilot.md"><img src="assets/projects/patchpilot.svg" width="100%" alt="PatchPilot — project brief" /></a>
+<h3>PatchPilot</h3>
+<p>AI-assisted Python vulnerability analysis, remediation suggestions, re-scanning and reports.</p>
+<p><sub>Python · FastAPI · Next.js · Gemma</sub></p>
+<p><a href="portfolio/projects/patchpilot.md"><strong>Project brief →</strong></a> &nbsp; <a href="https://github.com/Swastikvitthare/PatchPilot">Public source</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="portfolio/projects/ocasia.md"><img src="assets/projects/ocasia.svg" width="100%" alt="OCASIA — project brief" /></a>
+<h3>OCASIA</h3>
+<p>A multi-tenant commerce workspace for product catalogues, inventory, orders and storefronts.</p>
+<p><sub>Next.js · Supabase · PostgreSQL</sub></p>
+<p><a href="portfolio/projects/ocasia.md"><strong>Project brief →</strong></a> &nbsp; <sub>Private source · provider integrations in development</sub></p>
+</td>
 </tr>
 <tr>
-<td width="50%"><a href="portfolio/divisions/ocasia.md"><img src="assets/ocasia.svg" width="100%" alt="OCASIA — Commerce &amp; business systems" /></a></td>
-<td width="50%"><a href="portfolio/divisions/atlas.md"><img src="assets/atlas.svg" width="100%" alt="ATLAS — Digital experiences &amp; knowledge systems" /></a></td>
+<td width="50%" valign="top">
+<a href="portfolio/projects/berlin-house.md"><img src="assets/projects/berlin-house.svg" width="100%" alt="The Berlin House — project brief" /></a>
+<h3>The Berlin House</h3>
+<p>Responsive hospitality website with accommodation discovery, campus directions and enquiries.</p>
+<p><sub>HTML · CSS · JavaScript</sub></p>
+<p><a href="portfolio/projects/berlin-house.md"><strong>Project brief →</strong></a> &nbsp; <sub>Private source</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="portfolio/projects/private-library.md"><img src="assets/projects/private-library.svg" width="100%" alt="The Private Library — project brief" /></a>
+<h3>The Private Library</h3>
+<p>A personal reading platform with catalogue search, an interactive PDF reader, notes and progress.</p>
+<p><sub>JavaScript · PDF.js</sub></p>
+<p><a href="portfolio/projects/private-library.md"><strong>Project brief →</strong></a> &nbsp; <sub>Private source</sub></p>
+</td>
 </tr>
 <tr>
-<td width="50%"><a href="portfolio/divisions/signal.md"><img src="assets/signal.svg" width="100%" alt="SIGNAL — Media &amp; embedded systems" /></a></td>
-<td width="50%"><a href="portfolio/divisions/nexus.md"><img src="assets/nexus.svg" width="100%" alt="NEXUS — Systems engineering &amp; automation" /></a></td>
+<td width="50%" valign="top">
+<a href="portfolio/projects/offlinemix.md"><img src="assets/projects/offlinemix.svg" width="100%" alt="OfflineMix — project brief" /></a>
+<h3>OfflineMix</h3>
+<p>Android library for organizing and playing supported local audio. APK artifact; device playback not re-tested.</p>
+<p><sub>Android · Local media</sub></p>
+<p><a href="portfolio/projects/offlinemix.md"><strong>Project brief →</strong></a> &nbsp; <sub>Artifact · not a public release</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="portfolio/projects/visioncore.md"><img src="assets/projects/visioncore.svg" width="100%" alt="VisionCore — project brief" /></a>
+<h3>VisionCore</h3>
+<p>Local multimodal browser assistant prototype exploring structured outputs and local model integration.</p>
+<p><sub>Chromium · JavaScript · Ollama</sub></p>
+<p><a href="portfolio/projects/visioncore.md"><strong>Project brief →</strong></a> &nbsp; <sub>Prototype · reliability still experimental</sub></p>
+</td>
 </tr>
 </table>
 
 <details>
-<summary><strong>Expand complete workstream index / 59 entries</strong></summary>
+<summary><strong>Additional builds and technical experiments</strong></summary>
 
-**[SENTINEL](portfolio/divisions/sentinel.md)** — Security engineering & intelligence
-
-PatchPilot · Sentinel Scan · SecretWatch · Remedy AI · PatchVerify · AuditForge · IntelLens
-
-**[CORTEX](portfolio/divisions/cortex.md)** — Applied AI & browser intelligence
-
-VisionCore · PageLens · Sightline · Consensus AI · SchemaGuard · Resilience Engine · ModelFoundry · DualCore AI · Assistive Interface Lab
-
-**[OCASIA](portfolio/divisions/ocasia.md)** — Commerce & business systems
-
-OCASIA · TenantCore · AccessMatrix · CatalogFlow · StockGuard · OrderFlow · CustomerDesk · Storefront Studio · Commerce Studio AI · ChannelBridge · ParcelDesk · BillingCore · EnquiryDesk · OpsConsole
-
-**[ATLAS](portfolio/divisions/atlas.md)** — Digital experiences & knowledge systems
-
-The Berlin House · CampusAtlas · StayShowcase · ContactFlow · The Private Library · ShelfIndex · FolioReader · FocusSpace · ReadTrack · Ronin Identity · BeastMode Studio
-
-**[SIGNAL](portfolio/divisions/signal.md)** — Media & embedded systems
-
-OfflineMix · MediaIndex · PreferenceBridge · MotionLink · TiltDrive · SerialBridge · MotionScope · SensorLedger · GestureHub · ModeWheel · MicroDisplay · GestureNav
-
-**[NEXUS](portfolio/divisions/nexus.md)** — Systems engineering & automation
-
-SystemTune · DeltaSync · InputMatrix · BootLab · NetworkRelay · AgentWorkbench
+| Project | Description | Stage |
+| :-- | :-- | :-- |
+| [BeastMode Studio](portfolio/projects/beastmode.md) | Single-file interactive web experience | HTML artifact |
+| [MotionLink](portfolio/projects/motionlink.md) | ESP8266 and MPU6050 motion interface | Prototype |
+| [SystemTune](portfolio/projects/systemtune.md) | Windows maintenance and resource reporting | Script artifact |
 
 </details>
 
-[Full engineering directory →](portfolio/README.md) &nbsp;·&nbsp; [Evidence and release boundaries →](portfolio/evidence.md)
+## Engineering directory
 
-## 03 / Security & intelligence
+A categorized archive of **all 59 named workstreams**, including components, utilities, prototypes and research. Open a category to see the complete inventory and maturity labels.
 
-| Discipline | Research focus |
+<table>
+<tr>
+<td width="50%" valign="top"><a href="portfolio/divisions/security.md"><img src="assets/security.svg" width="100%" alt="Cybersecurity &amp; OSINT — 7 workstreams" /></a><p><a href="portfolio/divisions/security.md">Cybersecurity &amp; OSINT →</a></p></td>
+<td width="50%" valign="top"><a href="portfolio/divisions/ai.md"><img src="assets/ai.svg" width="100%" alt="Artificial Intelligence — 9 workstreams" /></a><p><a href="portfolio/divisions/ai.md">Artificial Intelligence →</a></p></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="portfolio/divisions/commerce.md"><img src="assets/commerce.svg" width="100%" alt="Business &amp; Commerce — 14 workstreams" /></a><p><a href="portfolio/divisions/commerce.md">Business &amp; Commerce →</a></p></td>
+<td width="50%" valign="top"><a href="portfolio/divisions/web.md"><img src="assets/web.svg" width="100%" alt="Web &amp; Digital Products — 11 workstreams" /></a><p><a href="portfolio/divisions/web.md">Web &amp; Digital Products →</a></p></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="portfolio/divisions/embedded.md"><img src="assets/embedded.svg" width="100%" alt="Embedded &amp; Media — 12 workstreams" /></a><p><a href="portfolio/divisions/embedded.md">Embedded &amp; Media →</a></p></td>
+<td width="50%" valign="top"><a href="portfolio/divisions/systems.md"><img src="assets/systems.svg" width="100%" alt="Systems &amp; Automation — 6 workstreams" /></a><p><a href="portfolio/divisions/systems.md">Systems &amp; Automation →</a></p></td>
+</tr>
+</table>
+
+<p align="center"><a href="portfolio/README.md"><strong>View the complete engineering archive →</strong></a></p>
+
+## Security & intelligence research
+
+My interests include defensive application security and open-source intelligence (OSINT): understanding how systems fail, assessing publicly available information, verifying evidence and communicating findings responsibly. I focus on authorized testing, privacy and responsible disclosure.
+
+| Area | Current focus |
 | :-- | :-- |
-| **Application security** | Static analysis, security findings, remediation, re-scanning and reporting |
-| **Open-source intelligence (OSINT)** | Public-source research, provenance, credibility and evidence assessment |
-| **AI reliability** | Model output validation, resilience and provider integration |
-| **Defensive systems research** | Trust boundaries, configuration and authorized testing |
-| **Research principles** | Privacy, reproducible evidence and responsible disclosure |
+| Application security | Static analysis, secure development, remediation and re-scanning |
+| OSINT | Public-source research, source assessment and verification |
+| AI reliability | Local inference, structured responses and integration testing |
+| Accessibility | Inclusive interfaces and human-computer interaction |
 
-```text
-RESEARCH     / Understand the system and evaluate the evidence.
-ENGINEERING  / Design around actual requirements and constraints.
-SECURITY     / Identify trust boundaries and failure modes.
-VALIDATION   / Test behavior before claiming reliability.
-ITERATION    / Improve the system through feedback.
-```
+## Technical toolkit
 
-## 04 / Technical toolkit
+<table>
+<tr><td width="25%"><strong>Languages</strong></td><td><code>Python</code> &nbsp; <code>TypeScript</code> &nbsp; <code>JavaScript</code> &nbsp; <code>HTML</code> &nbsp; <code>CSS</code></td></tr>
+<tr><td><strong>Application stack</strong></td><td><code>React</code> &nbsp; <code>Next.js</code> &nbsp; <code>FastAPI</code> &nbsp; <code>PDF.js</code></td></tr>
+<tr><td><strong>Data &amp; infrastructure</strong></td><td><code>Supabase</code> &nbsp; <code>PostgreSQL</code> &nbsp; <code>Git</code> &nbsp; <code>Linux</code></td></tr>
+<tr><td><strong>AI &amp; hardware</strong></td><td><code>Ollama</code> &nbsp; <code>ESP8266</code> &nbsp; <code>Arduino</code> &nbsp; <code>MPU6050</code></td></tr>
+</table>
 
-**Languages**
+## Explore more
 
-<p>
-  <img alt="Python" src="https://img.shields.io/badge/Python-17191c?style=flat-square&logo=python&logoColor=white" />
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-17191c?style=flat-square&logo=typescript&logoColor=white" />
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-17191c?style=flat-square&logo=javascript&logoColor=white" />
-  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-17191c?style=flat-square&logo=html5&logoColor=white" />
-  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-17191c?style=flat-square&logo=css&logoColor=white" />
-</p>
+<a href="https://github.com/Swastikvitthare?tab=repositories"><strong>GitHub repositories →</strong></a> &nbsp; · &nbsp; <a href="portfolio/README.md">Complete archive</a> &nbsp; · &nbsp; <a href="portfolio/evidence.md">Project evidence</a>
 
-**Application engineering**
-
-<p>
-  <img alt="React" src="https://img.shields.io/badge/React-17191c?style=flat-square&logo=react&logoColor=white" />
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-17191c?style=flat-square&logo=nextdotjs&logoColor=white" />
-  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-17191c?style=flat-square&logo=fastapi&logoColor=white" />
-  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-17191c?style=flat-square&logo=supabase&logoColor=white" />
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-17191c?style=flat-square&logo=postgresql&logoColor=white" />
-</p>
-
-**AI, embedded & systems**
-
-<p>
-  <img alt="Ollama" src="https://img.shields.io/badge/Ollama-17191c?style=flat-square&logo=ollama&logoColor=white" />
-  <img alt="Arduino" src="https://img.shields.io/badge/Arduino-17191c?style=flat-square&logo=arduino&logoColor=white" />
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-17191c?style=flat-square&logo=linux&logoColor=white" />
-  <img alt="Git" src="https://img.shields.io/badge/Git-17191c?style=flat-square&logo=git&logoColor=white" />
-</p>
-
-Additional exploration: ESP8266, motion sensors, Android media, local language models, browser extensions and accessibility.
-
-## 05 / Public work & private development
-
-[PatchPilot source](https://github.com/Swastikvitthare/PatchPilot) · [PatchPilot demo](https://swastikvitthare.github.io/PatchPilot/) · [Public repositories](https://github.com/Swastikvitthare?tab=repositories)
-
-OCASIA, The Berlin House and The Private Library are private repositories. Product-level descriptions are provided here without exposing source code, confidential configuration or personal documents.
+Private work is presented at the product level, without publishing private source code, documents or credentials.
 
 ---
 
-<p align="center"><strong>THE RONIN ENGINEER</strong><br/><sub>Independent thinking. Deliberate engineering.</sub></p>
+<p align="center"><strong>Swastik Vitthare</strong><br/><sub>Research carefully. Build deliberately. Verify the result.</sub></p>
