@@ -1,6 +1,6 @@
-# Engineering directory
+# Swastik Vitthare’s engineering directory
 
-[Return to profile](../README.md) · [Evidence and maturity](evidence.md)
+[Swastik Vitthare on GitHub](https://github.com/Swastikvitthare) · [Evidence and maturity](evidence.md)
 
 A navigable archive of 59 named products, modules, prototypes, utilities and research workstreams. Many component labels are portfolio branding, not separate released products or companies.
 
