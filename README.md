@@ -13,7 +13,7 @@
 
 ## About
 
-I learn by building. With OCASIA I’m learning how an order and its inventory stay in sync. With MotionLink I’m exploring how a tilt of the hand can become input on a PC. My GitHub also follows my work on local AI, web apps, automation, and security tools like PatchPilot.
+I’m Swastik Vitthare, a learner and developer. I build web apps and tools for sellers, experiment with AI models that run on my PC, and study how to find and fix security issues in Python. My hardware and systems work includes motion sensors, offline audio, controller input, and Windows and Linux utilities.
 
 <table>
 <tr>
