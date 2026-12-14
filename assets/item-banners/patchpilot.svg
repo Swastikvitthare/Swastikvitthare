@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 168" role="img" aria-labelledby="t d">
+<title id="t">PatchPilot</title><desc id="d">A code diff with removed and added lines.</desc>
+<defs><pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M14 0H0v14" fill="none" stroke="#454443" stroke-width=".7"/></pattern></defs>
+<rect width="100%" height="100%" fill="#1d1e20"/>
+<g transform="translate(420 0)">
+<path d="M0 168 76 0h144v168z" fill="#292a2c"/><path d="M0 168 76 0h144v168z" fill="url(#grid)"/>
+<circle cx="113" cy="81" r="58" fill="#903d38"/>
+<g transform="translate(33 9)" fill="none" stroke="#f5eddd" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 15h96l26 26v86H20z M116 15v26h26 M37 66h13m13 0h51 M37 93h14m-7-7v14m19-7h65"/></g></g>
+<path d="M25 40h24" stroke="#dc7164" stroke-width="4"/><text x="60" y="45" fill="#e3b6a9" font-family="Arial,sans-serif" font-size="15" font-weight="bold" letter-spacing="1.25">PYTHON SECURITY</text>
+<text x="24" y="106" fill="#f3ede2" font-family="Georgia,serif" font-size="47">PatchPilot</text>
+<path d="M26 138h352" stroke="#53504d"/><path d="M26 138h35" stroke="#cc6b60" stroke-width="2"/>
+</svg>

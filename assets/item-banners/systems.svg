@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 168" role="img" aria-labelledby="t d">
+<title id="t">Systems &amp; Automation</title><desc id="d">Branching scheduled tasks that converge on a result.</desc>
+<defs><pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M14 0H0v14" fill="none" stroke="#454443" stroke-width=".7"/></pattern></defs>
+<rect width="100%" height="100%" fill="#1d1e20"/>
+<g transform="translate(420 0)">
+<path d="M0 168 76 0h144v168z" fill="#292a2c"/><path d="M0 168 76 0h144v168z" fill="url(#grid)"/>
+<circle cx="113" cy="81" r="58" fill="#903d38"/>
+<g transform="translate(33 9)" fill="none" stroke="#f5eddd" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"><path d="M32 72h22V35h25m-25 37v37h25m29-74h20v74h-20m20-37h23"/><circle cx="19" cy="72" r="13"/><rect x="79" y="22" width="29" height="26" rx="3"/><rect x="79" y="96" width="29" height="26" rx="3"/><path d="m140 64 10 8-10 8"/></g></g>
+<path d="M25 40h24" stroke="#dc7164" stroke-width="4"/><text x="60" y="45" fill="#e3b6a9" font-family="Arial,sans-serif" font-size="15" font-weight="bold" letter-spacing="1.25">ENGINEERING DIRECTORY</text>
+<text x="24" y="106" fill="#f3ede2" font-family="Georgia,serif" font-size="34">Systems &amp; Automation</text>
+<path d="M26 138h352" stroke="#53504d"/><path d="M26 138h35" stroke="#cc6b60" stroke-width="2"/>
+</svg>

@@ -32,14 +32,14 @@ A selection of repository-backed products and hands-on prototypes. Each brief ex
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="portfolio/projects/patchpilot.md"><img src="https://images.unsplash.com/photo-1759661881353-5b9cc55e1cf4?auto=format&amp;fit=crop&amp;w=800&amp;h=208&amp;q=82" width="100%" alt="PatchPilot — Dark programming monitor (illustrative photograph)" /></a>
+<a href="portfolio/projects/patchpilot.md"><img src="assets/item-banners/patchpilot.svg" width="100%" alt="PatchPilot — A code diff with removed and added lines" /></a>
 <h3>PatchPilot</h3>
 <p>AI-assisted Python vulnerability analysis, remediation suggestions, re-scanning and reports.</p>
 <p><sub>Python · FastAPI · Next.js · Gemma</sub></p>
 <p><a href="portfolio/projects/patchpilot.md"><strong>Project brief →</strong></a> &nbsp; <a href="https://github.com/Swastikvitthare/PatchPilot">Public source</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="portfolio/projects/ocasia.md"><img src="https://images.unsplash.com/photo-1749244768351-2726dc23d26c?auto=format&amp;fit=crop&amp;w=800&amp;h=208&amp;q=82" width="100%" alt="OCASIA — Warehouse inventory aisle (illustrative photograph)" /></a>
+<a href="portfolio/projects/ocasia.md"><img src="assets/item-banners/ocasia.svg" width="100%" alt="OCASIA — Three isometric inventory cartons" /></a>
 <h3>OCASIA</h3>
 <p>A multi-tenant commerce workspace for product catalogues, inventory, orders and storefronts.</p>
 <p><sub>Next.js · Supabase · PostgreSQL</sub></p>
@@ -48,14 +48,14 @@ A selection of repository-backed products and hands-on prototypes. Each brief ex
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="portfolio/projects/berlin-house.md"><img src="https://images.unsplash.com/photo-1774254913143-f2c567ff6ffd?auto=format&amp;fit=crop&amp;w=800&amp;h=208&amp;q=82" width="100%" alt="The Berlin House — Architectural study of residential balconies (illustrative photograph)" /></a>
+<a href="portfolio/projects/berlin-house.md"><img src="assets/item-banners/berlin-house.svg" width="100%" alt="The Berlin House — An architectural elevation of a residential building" /></a>
 <h3>The Berlin House</h3>
 <p>Responsive hospitality website with accommodation discovery, campus directions and enquiries.</p>
 <p><sub>HTML · CSS · JavaScript</sub></p>
 <p><a href="portfolio/projects/berlin-house.md"><strong>Project brief →</strong></a> &nbsp; <sub>Private source</sub></p>
 </td>
 <td width="50%" valign="top">
-<a href="portfolio/projects/private-library.md"><img src="https://images.unsplash.com/photo-1508107536691-b1449928187d?auto=format&amp;fit=crop&amp;w=800&amp;h=208&amp;q=82" width="100%" alt="The Private Library — Traditional library shelves (illustrative photograph)" /></a>
+<a href="portfolio/projects/private-library.md"><img src="assets/item-banners/private-library.svg" width="100%" alt="The Private Library — Open pages and a ribbon bookmark" /></a>
 <h3>The Private Library</h3>
 <p>A personal reading platform with catalogue search, an interactive PDF reader, notes and progress.</p>
 <p><sub>JavaScript · PDF.js</sub></p>
@@ -64,14 +64,14 @@ A selection of repository-backed products and hands-on prototypes. Each brief ex
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="portfolio/projects/offlinemix.md"><img src="https://images.unsplash.com/photo-1662280804039-8708dd045d65?auto=format&amp;fit=crop&amp;w=800&amp;h=208&amp;q=82" width="100%" alt="OfflineMix — Headphones against a dark background (illustrative photograph)" /></a>
+<a href="portfolio/projects/offlinemix.md"><img src="assets/item-banners/offlinemix.svg" width="100%" alt="OfflineMix — Waveform cut into a vinyl record" /></a>
 <h3>OfflineMix</h3>
 <p>Android library for organizing and playing supported local audio. APK artifact; device playback not re-tested.</p>
 <p><sub>Android · Local media</sub></p>
 <p><a href="portfolio/projects/offlinemix.md"><strong>Project brief →</strong></a> &nbsp; <sub>Artifact · not a public release</sub></p>
 </td>
 <td width="50%" valign="top">
-<a href="portfolio/projects/visioncore.md"><img src="https://images.unsplash.com/photo-1754039984985-ef607d80113a?auto=format&amp;fit=crop&amp;w=800&amp;h=208&amp;q=82" width="100%" alt="VisionCore — Low-light programming workspace (illustrative photograph)" /></a>
+<a href="portfolio/projects/visioncore.md"><img src="assets/item-banners/visioncore.svg" width="100%" alt="VisionCore — A vision target inside a browser frame" /></a>
 <h3>VisionCore</h3>
 <p>Local multimodal browser assistant prototype exploring structured outputs and local model integration.</p>
 <p><sub>Chromium · JavaScript · Ollama</sub></p>
@@ -85,9 +85,9 @@ A selection of repository-backed products and hands-on prototypes. Each brief ex
 
 | Project | Description | Stage |
 | :-- | :-- | :-- |
-| [<img src="https://images.unsplash.com/photo-1774901128215-3549cc686921?auto=format&amp;fit=crop&amp;w=450&amp;h=128&amp;q=82" width="150" alt="BeastMode Studio — Dark-theme code editor (illustrative photograph)" />](portfolio/projects/beastmode.md)<br/>[BeastMode Studio](portfolio/projects/beastmode.md) | Single-file interactive web experience | HTML artifact |
-| [<img src="https://images.unsplash.com/photo-1731400800900-1bce57414c09?auto=format&amp;fit=crop&amp;w=450&amp;h=128&amp;q=82" width="150" alt="MotionLink — Blue circuit board close-up (illustrative photograph)" />](portfolio/projects/motionlink.md)<br/>[MotionLink](portfolio/projects/motionlink.md) | ESP8266 and MPU6050 motion interface | Prototype |
-| [<img src="https://images.unsplash.com/photo-1756801370266-f589801cedc3?auto=format&amp;fit=crop&amp;w=450&amp;h=128&amp;q=82" width="150" alt="SystemTune — Computer processor installation (illustrative photograph)" />](portfolio/projects/systemtune.md)<br/>[SystemTune](portfolio/projects/systemtune.md) | Windows maintenance and resource reporting | Script artifact |
+| [<img src="assets/item-banners/beastmode.svg" width="150" alt="BeastMode Studio — A cursor selecting a layered web canvas" />](portfolio/projects/beastmode.md)<br/>[BeastMode Studio](portfolio/projects/beastmode.md) | Single-file interactive web experience | HTML artifact |
+| [<img src="assets/item-banners/motionlink.svg" width="150" alt="MotionLink — A tilted sensor board and three motion axes" />](portfolio/projects/motionlink.md)<br/>[MotionLink](portfolio/projects/motionlink.md) | ESP8266 and MPU6050 motion interface | Prototype |
+| [<img src="assets/item-banners/systemtune.svg" width="150" alt="SystemTune — Three adjustable system controls" />](portfolio/projects/systemtune.md)<br/>[SystemTune](portfolio/projects/systemtune.md) | Windows maintenance and resource reporting | Script artifact |
 
 </details>
 
@@ -97,16 +97,16 @@ A categorized archive of **all 59 named workstreams**, including components, uti
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="portfolio/divisions/security.md"><img src="https://images.unsplash.com/photo-1695668548342-c0c1ad479aee?auto=format&amp;fit=crop&amp;w=800&amp;h=208&amp;q=82" width="100%" alt="Cybersecurity &amp; OSINT — Server rack detail (illustrative photograph)" /></a><p><a href="portfolio/divisions/security.md">Cybersecurity &amp; OSINT →</a></p></td>
-<td width="50%" valign="top"><a href="portfolio/divisions/ai.md"><img src="https://images.unsplash.com/photo-1777672678418-d148a8c485bd?auto=format&amp;fit=crop&amp;w=800&amp;h=208&amp;q=82" width="100%" alt="Artificial intelligence — Processor and motherboard detail (illustrative photograph)" /></a><p><a href="portfolio/divisions/ai.md">Artificial Intelligence →</a></p></td>
+<td width="50%" valign="top"><a href="portfolio/divisions/security.md"><img src="assets/item-banners/security.svg" width="100%" alt="Cybersecurity &amp; OSINT — A magnifying lens over a fingerprint" /></a><p><a href="portfolio/divisions/security.md">Cybersecurity &amp; OSINT →</a></p></td>
+<td width="50%" valign="top"><a href="portfolio/divisions/ai.md"><img src="assets/item-banners/ai.svg" width="100%" alt="Artificial Intelligence — Weighted connections between model layers" /></a><p><a href="portfolio/divisions/ai.md">Artificial Intelligence →</a></p></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="portfolio/divisions/commerce.md"><img src="https://images.unsplash.com/photo-1643155551650-1a81a7de6f7d?auto=format&amp;fit=crop&amp;w=800&amp;h=208&amp;q=82" width="100%" alt="Business &amp; commerce — Warehouse shelving (illustrative photograph)" /></a><p><a href="portfolio/divisions/commerce.md">Business &amp; Commerce →</a></p></td>
-<td width="50%" valign="top"><a href="portfolio/divisions/web.md"><img src="https://images.unsplash.com/photo-1782868056216-1c0aaa446c7b?auto=format&amp;fit=crop&amp;w=800&amp;h=208&amp;q=82" width="100%" alt="Web &amp; digital products — Geometric facade and shadow (illustrative photograph)" /></a><p><a href="portfolio/divisions/web.md">Web &amp; Digital Products →</a></p></td>
+<td width="50%" valign="top"><a href="portfolio/divisions/commerce.md"><img src="assets/item-banners/commerce.svg" width="100%" alt="Business &amp; Commerce — A purchase receipt with item lines and total" /></a><p><a href="portfolio/divisions/commerce.md">Business &amp; Commerce →</a></p></td>
+<td width="50%" valign="top"><a href="portfolio/divisions/web.md"><img src="assets/item-banners/web.svg" width="100%" alt="Web &amp; Digital Products — A responsive layout in desktop and mobile view" /></a><p><a href="portfolio/divisions/web.md">Web &amp; Digital Products →</a></p></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="portfolio/divisions/embedded.md"><img src="https://images.unsplash.com/photo-1684430598623-e04d754cec59?auto=format&amp;fit=crop&amp;w=800&amp;h=208&amp;q=82" width="100%" alt="Embedded systems &amp; media — Printed circuit board macro photograph (illustrative photograph)" /></a><p><a href="portfolio/divisions/embedded.md">Embedded &amp; Media →</a></p></td>
-<td width="50%" valign="top"><a href="portfolio/divisions/systems.md"><img src="https://images.unsplash.com/photo-1774901128215-3549cc686921?auto=format&amp;fit=crop&amp;w=800&amp;h=208&amp;q=82" width="100%" alt="Systems &amp; automation — Code editor and automation workspace (illustrative photograph)" /></a><p><a href="portfolio/divisions/systems.md">Systems &amp; Automation →</a></p></td>
+<td width="50%" valign="top"><a href="portfolio/divisions/embedded.md"><img src="assets/item-banners/embedded.svg" width="100%" alt="Embedded &amp; Media — Circuit traces crossing an integrated circuit" /></a><p><a href="portfolio/divisions/embedded.md">Embedded &amp; Media →</a></p></td>
+<td width="50%" valign="top"><a href="portfolio/divisions/systems.md"><img src="assets/item-banners/systems.svg" width="100%" alt="Systems &amp; Automation — Branching scheduled tasks that converge on a result" /></a><p><a href="portfolio/divisions/systems.md">Systems &amp; Automation →</a></p></td>
 </tr>
 </table>
 

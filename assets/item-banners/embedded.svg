@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 168" role="img" aria-labelledby="t d">
+<title id="t">Embedded &amp; Media</title><desc id="d">Circuit traces crossing an integrated circuit.</desc>
+<defs><pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M14 0H0v14" fill="none" stroke="#454443" stroke-width=".7"/></pattern></defs>
+<rect width="100%" height="100%" fill="#1d1e20"/>
+<g transform="translate(420 0)">
+<path d="M0 168 76 0h144v168z" fill="#292a2c"/><path d="M0 168 76 0h144v168z" fill="url(#grid)"/>
+<circle cx="113" cy="81" r="58" fill="#903d38"/>
+<g transform="translate(33 9)" fill="none" stroke="#f5eddd" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"><rect x="55" y="42" width="56" height="54" rx="4"/><path d="M65 42V21H26m57 21V13m16 29V28h31 M55 55H26L12 41m43 31H11m44 13H34l-15 15 M67 96v22H40m43-22v36m16-36v17h34m-22-58h29l13-14m-42 31h40m-40 14h22l14 14 M69 55h28v27H69z"/></g></g>
+<path d="M25 40h24" stroke="#dc7164" stroke-width="4"/><text x="60" y="45" fill="#e3b6a9" font-family="Arial,sans-serif" font-size="15" font-weight="bold" letter-spacing="1.25">ENGINEERING DIRECTORY</text>
+<text x="24" y="106" fill="#f3ede2" font-family="Georgia,serif" font-size="39">Embedded &amp; Media</text>
+<path d="M26 138h352" stroke="#53504d"/><path d="M26 138h35" stroke="#cc6b60" stroke-width="2"/>
+</svg>

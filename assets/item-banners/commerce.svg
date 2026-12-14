@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 168" role="img" aria-labelledby="t d">
+<title id="t">Business &amp; Commerce</title><desc id="d">A purchase receipt with item lines and total.</desc>
+<defs><pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M14 0H0v14" fill="none" stroke="#454443" stroke-width=".7"/></pattern></defs>
+<rect width="100%" height="100%" fill="#1d1e20"/>
+<g transform="translate(420 0)">
+<path d="M0 168 76 0h144v168z" fill="#292a2c"/><path d="M0 168 76 0h144v168z" fill="url(#grid)"/>
+<circle cx="113" cy="81" r="58" fill="#903d38"/>
+<g transform="translate(33 9)" fill="none" stroke="#f5eddd" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"><path d="M36 12l9 5 9-5 9 5 9-5 9 5 9-5 9 5 9-5 9 5 9-5v119l-9-5-9 5-9-5-9 5-9-5-9 5-9-5-9 5-9-5-9 5z M50 43h45m-45 19h32m19 0h11M50 77h27m24 0h11M50 95h62m-24 13h24"/></g></g>
+<path d="M25 40h24" stroke="#dc7164" stroke-width="4"/><text x="60" y="45" fill="#e3b6a9" font-family="Arial,sans-serif" font-size="15" font-weight="bold" letter-spacing="1.25">ENGINEERING DIRECTORY</text>
+<text x="24" y="106" fill="#f3ede2" font-family="Georgia,serif" font-size="39">Business &amp; Commerce</text>
+<path d="M26 138h352" stroke="#53504d"/><path d="M26 138h35" stroke="#cc6b60" stroke-width="2"/>
+</svg>
