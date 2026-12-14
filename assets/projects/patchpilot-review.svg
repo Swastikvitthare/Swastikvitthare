@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="210" viewBox="0 0 760 210" role="img" aria-labelledby="title desc">
+  <title id="title">PatchPilot review example</title>
+  <desc id="desc">Illustrative Python diff. Replace a hardcoded demo token with a lookup of the API_TOKEN environment variable, then review the change and re-scan.</desc>
+  <rect width="760" height="210" rx="12" fill="#191b1e"/>
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="36" font-size="21" font-weight="bold" fill="#f1eee8">Patch review</text>
+    <text x="736" y="35" text-anchor="end" font-size="17" fill="#bcbab7">Illustrative Python diff</text>
+  </g>
+  <rect x="16" y="55" width="728" height="42" rx="4" fill="#3b292b"/>
+  <rect x="16" y="101" width="728" height="42" rx="4" fill="#20362e"/>
+  <g font-family="Consolas, monospace" font-size="21">
+    <text x="30" y="83" fill="#ffb9ad">− token = "demo-token"</text>
+    <text x="30" y="129" fill="#b8e4c9">+ token = os.environ["API_TOKEN"]</text>
+  </g>
+  <path d="M24 159H736" stroke="#44464a"/>
+  <text x="24" y="188" fill="#e5dfd5" font-family="Arial, sans-serif" font-size="18">Finding: hardcoded credential</text>
+  <text x="736" y="188" text-anchor="end" fill="#e5dfd5" font-family="Arial, sans-serif" font-size="18">Review change → Re-scan</text>
+</svg>
